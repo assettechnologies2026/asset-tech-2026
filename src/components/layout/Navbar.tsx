@@ -26,25 +26,18 @@ export function Navbar() {
         aria-label="Primary"
         className="relative flex items-center gap-2 rounded-full border border-ln bg-[color-mix(in_srgb,var(--tile)_82%,transparent)] py-1.5 pl-4 pr-2 shadow-[0_8px_30px_rgba(10,18,48,0.08)] backdrop-blur-xl"
       >
-        <Link href="/" className="flex shrink-0 items-center" aria-label={`${company.name} home`}>
-          {/* Light theme logo */}
+        <Link
+          href="/"
+          className="flex shrink-0 items-center rounded-full dark:bg-white dark:px-3"
+          aria-label={`${company.name} home`}
+        >
           <Image
             src="/logo/Logo_Dark.png"
             alt={company.name}
             width={2576}
             height={890}
             priority
-            className="h-11 w-auto dark:hidden sm:h-12"
-          />
-          {/* Dark theme logo */}
-          <Image
-            src="/logo/Logo_Light.png"
-            alt=""
-            aria-hidden="true"
-            width={2576}
-            height={890}
-            priority
-            className="hidden h-11 w-auto dark:block sm:h-12"
+            className="h-11 w-auto sm:h-12"
           />
         </Link>
 
