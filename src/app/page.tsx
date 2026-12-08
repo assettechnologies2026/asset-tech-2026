@@ -24,8 +24,8 @@ export default function HomePage() {
       <BentoGrid />
       {/* Carousel 1 */}
       <LogoCarousel
-  eyebrow="Trusted by"
-  title="Clients & Partners"
+  
+  title="Trusted by"
   folder="logo/Clients"
   count={21}
   speed={0.25}
